@@ -1,0 +1,174 @@
+2025-06-25 15:10:29 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-06-25 15:10:31 INFO  TestProject - The userRefNo is:: --6879137
+2025-06-25 15:10:31 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-06-25 15:10:31 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-06-25 15:10:31 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=62126417, endDate=29 Jul 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=60}]
+2025-06-25 15:10:31 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-06-25 15:10:31 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-06-25 15:10:32 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-06-25 15:10:32 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-06-25 15:10:33 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=63420000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=60240000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-06-25 15:10:33 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-06-25 15:10:33 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:10:33 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-07-29 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "858951",
+    "pmtrfnum": "80169611",
+    "finalbhk": "3",
+    "uotrfnum": "62126417",
+    "userfnum": "40513135"
+}
+2025-06-25 15:10:33 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:30:55 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-06-25 15:30:57 INFO  TestProject - The userRefNo is:: --6879137
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-06-25 15:30:57 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=62126417, endDate=29 Jul 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=61}]
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-06-25 15:30:57 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-06-25 15:30:59 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=63420000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=60240000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-06-25 15:30:59 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-06-25 15:30:59 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:30:59 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-07-29 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "858957",
+    "pmtrfnum": "80169977",
+    "finalbhk": "3",
+    "uotrfnum": "62126417",
+    "userfnum": "40513135"
+}
+2025-06-25 15:30:59 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:36:14 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-06-25 15:36:16 INFO  TestProject - The userRefNo is:: --6879137
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-06-25 15:36:16 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=62126417, endDate=29 Jul 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=62}]
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-06-25 15:36:16 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-06-25 15:36:17 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=63420000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=60240000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-06-25 15:36:17 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-06-25 15:36:17 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:36:18 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-07-29 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "858971",
+    "pmtrfnum": "80170143",
+    "finalbhk": "3",
+    "uotrfnum": "62126417",
+    "userfnum": "40513135"
+}
+2025-06-25 15:36:18 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:42:38 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-06-25 15:42:40 INFO  TestProject - The userRefNo is:: --6879137
+2025-06-25 15:42:40 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-06-25 15:42:40 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-06-25 15:42:41 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=62126417, endDate=29 Jul 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=63}]
+2025-06-25 15:42:41 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-06-25 15:42:41 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-06-25 15:42:41 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-06-25 15:42:41 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-06-25 15:42:42 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=63420000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=60240000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-06-25 15:42:42 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-06-25 15:42:42 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 15:42:42 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-07-29 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "858981",
+    "pmtrfnum": "80170369",
+    "finalbhk": "3",
+    "uotrfnum": "62126417",
+    "userfnum": "40513135"
+}
+2025-06-25 15:42:42 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 16:28:04 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-06-25 16:28:15 INFO  TestProject - The userRefNo is:: --6879137
+2025-06-25 16:28:15 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-06-25 16:28:15 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-06-25 16:28:28 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=62126417, endDate=29 Jul 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=64}]
+2025-06-25 16:28:28 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-06-25 16:28:28 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-06-25 16:28:28 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-06-25 16:28:28 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-06-25 16:28:29 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=63420000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=60240000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-06-25 16:28:29 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-06-25 16:28:29 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-06-25 16:28:30 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-07-29 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "858995",
+    "pmtrfnum": "80171323",
+    "finalbhk": "3",
+    "uotrfnum": "62126417",
+    "userfnum": "40513135"
+}
+2025-06-25 16:28:30 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-03 22:05:44 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-09-03 22:05:48 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-09-03 22:05:48 INFO  TestProject - Log---> No project details found.
+2025-09-03 22:05:48 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-09-03 22:05:49 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-09-03 22:05:49 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-09-03 22:05:51 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-03 22:05:52 INFO  TestProject - Save Project Response:
+{
+    
+}
+2025-09-03 22:05:52 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-03 22:07:53 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-09-03 22:07:56 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-09-03 22:07:59 INFO  TestProject - Log---> No project details found.
+2025-09-03 22:07:59 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-09-03 22:08:00 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-09-03 22:08:00 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-09-03 22:08:00 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-03 22:08:01 INFO  TestProject - Save Project Response:
+{
+    
+}
+2025-09-03 22:08:01 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-04 22:59:32 INFO  TestProject - ===== Test: GetDataOfUser started =====
+2025-09-04 22:59:34 INFO  TestProject - The userRefNo is:: --6879137
+2025-09-04 22:59:34 INFO  TestProject - ===== Test: GetDataOfUser completed =====
+2025-09-04 22:59:34 INFO  TestProject - ===== Test: getProjectDetails started =====
+2025-09-04 22:59:35 ERROR TestProject - Project found[{plPlus=false, spmrfnum=313239, orderId=63485839, endDate=22 Sep 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=41}, {plPlus=false, spmrfnum=313239, orderId=63485865, endDate=22 Sep 2025, packageName=Test Package for Project Listing, totalSuperUserListing=100, totalUnits=100, unitUsed=74}]
+2025-09-04 22:59:35 INFO  TestProject - ===== Test: getProjectDetails completed =====
+2025-09-04 22:59:35 INFO  TestProject - ===== Test: checkblacklist started =====
+2025-09-04 22:59:35 INFO  TestProject - ===== Test: checkblacklist completed =====
+2025-09-04 22:59:35 INFO  TestProject - ===== Test: GetProjectDescription started =====
+2025-09-04 22:59:36 INFO  TestProject - Project Unit Details: [{propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1057, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=64341000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=917853, bathroomDesc=3}, {propertyTypeCnd=10002, bhkCndDesc=3 BHK, coveredAreaUnitCnd=12800, coveredArea=1004, bathroomCnd=12002, coveredAreaUnit=Sq-ft, bhkCnd=11702, balconyCndDesc=1, propertyTypeDesc=Multistorey Apartment, balconyCnd=14200, price=61115000, pricePerSqft=null, areaShown=Carpet Area, minPrice=null, maxPrice=null, psmunitrfnum=942039, bathroomDesc=3}]
+2025-09-04 22:59:36 INFO  TestProject - ===== Test: GetProjectDescription completed =====
+2025-09-04 22:59:36 INFO  TestProject - ===== Test: postProjectTest completed =====
+2025-09-04 22:59:36 INFO  TestProject - Save Project Response:
+{
+    "msg": "success",
+    "ubiSuperUser": "null",
+    "ustenddate": "2025-09-22 00:00:00.0",
+    "isSubUser": "false",
+    "prjrfnum": "897731",
+    "pmtrfnum": "81226047",
+    "finalbhk": "3",
+    "uotrfnum": "63485839",
+    "userfnum": "41118973"
+}
+2025-09-04 22:59:36 INFO  TestProject - ===== Test: postProjectTest completed =====
